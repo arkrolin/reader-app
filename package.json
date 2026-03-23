@@ -1,0 +1,17 @@
+{
+  "name": "reader-app",
+  "version": "1.0.0",
+  "description": "冰织创建的TypeScript阅读器前端界面 📚✨",
+  "main": "index.html",
+  "scripts": {
+    "build": "tsc",
+    "start": "live-server"
+  },
+  "keywords": ["reader", "typescript", "frontend", "book"],
+  "author": "冰织",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "live-server": "^1.2.2"
+  }
+}
